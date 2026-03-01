@@ -1,0 +1,12 @@
+{
+  "name": "blue-verce-bot",
+  "version": "1.0.0",
+  "description": "Blue Verce Telegram Bot",
+  "main": "index.js",
+  "dependencies": {
+    "telegraf": "^4.15.0"
+  },
+  "scripts": {
+    "start": "node index.js"
+  }
+}
